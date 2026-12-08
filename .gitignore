@@ -24,6 +24,15 @@ __pycache__/
 !data/*.mat
 !data/*.npz
 
+# Shadow 3
+effic.0*
+mirr.0*
+optax.0*
+rmir.0*
+star.0*
+screen.0*
+ROT_SOUR
+
 data/test/*
 
 # C extensions
