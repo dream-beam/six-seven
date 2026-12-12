@@ -13,16 +13,19 @@ __pycache__/
 *.csv
 *.tif
 *.npz
-!assets/*.png
-!data/*.h5
-!data/*.hdf
-!data/*.hdf5
-!data/*.csv
-!data/*.dat
-!data/*.txt
-!data/*.json
-!data/*.mat
-!data/*.npz
+
+data/
+data/**
+# !assets/*.png
+# !data/*.h5
+# !data/*.hdf
+# !data/*.hdf5
+# !data/*.csv
+# !data/*.dat
+# !data/*.txt
+# !data/*.json
+# !data/*.mat
+# !data/*.npz
 
 # Shadow 3
 effic.0*
@@ -32,8 +35,6 @@ rmir.0*
 star.0*
 screen.0*
 ROT_SOUR
-
-data/test/*
 
 # C extensions
 *.so
